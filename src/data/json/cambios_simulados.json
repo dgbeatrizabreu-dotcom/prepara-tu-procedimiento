@@ -1,0 +1,12 @@
+[
+  {
+    "paciente_id": "PAC-061",
+    "nuevo_inicio": "2027-01-13T10:00",
+    "motivo": "Cambio de pabellón"
+  },
+  {
+    "paciente_id": "PAC-062",
+    "nuevo_inicio": "2027-01-14T09:30",
+    "motivo": "Retraso en el pabellón"
+  }
+]

@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Archivos de Google AI Studio y material interno: quedan solo en el computador
+.aistudio/
+public/assets/aistudio/
+metadata.json
+.env.example
+.vercel

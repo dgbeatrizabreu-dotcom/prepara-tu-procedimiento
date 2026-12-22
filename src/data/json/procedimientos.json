@@ -1,0 +1,379 @@
+{
+  "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas. Todo es ficticio.",
+  "procedimientos": [
+    {
+      "procedimiento_id": "PROC-01",
+      "nombre": "Cirugía de vesícula ambulatoria",
+      "especialidad_codigo": 4,
+      "duracion_estimada_min": 60,
+      "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas.",
+      "pasos": [
+        {
+          "paso_id": "S1",
+          "titulo": "Suspender el medicamento indicado",
+          "texto_simple": "Deja de tomar el medicamento anticoagulante de ejemplo que te indicó tu médico. Si tienes dudas, llama al centro.",
+          "desfase_horas": -168,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S2",
+          "titulo": "Preparar tus documentos",
+          "texto_simple": "Junta tu cédula, la orden médica y la lista de tus medicamentos.",
+          "desfase_horas": -72,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S3",
+          "titulo": "Ducha con jabón especial",
+          "texto_simple": "Dúchate la noche anterior con el jabón que te entregaron.",
+          "desfase_horas": -11.5,
+          "tipo": "hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S4",
+          "titulo": "Última comida",
+          "texto_simple": "Después de esta hora no comas ni tomes líquidos, salvo agua en poca cantidad.",
+          "desfase_horas": -8,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S9",
+          "titulo": "Ropa cómoda",
+          "texto_simple": "Usa ropa suelta y cómoda. No uses joyas ni esmalte de uñas.",
+          "desfase_horas": -3,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S5",
+          "titulo": "Llegar al centro",
+          "texto_simple": "Llega a la recepción del centro con tu acompañante.",
+          "desfase_horas": -2,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S6",
+          "titulo": "Venir con acompañante",
+          "texto_simple": "Ven con un adulto que te acompañe de vuelta a casa.",
+          "desfase_horas": -2,
+          "tipo": "llevar",
+          "critico": false
+        }
+      ]
+    },
+    {
+      "procedimiento_id": "PROC-02",
+      "nombre": "Cirugía de hernia ambulatoria",
+      "especialidad_codigo": 4,
+      "duracion_estimada_min": 60,
+      "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas.",
+      "pasos": [
+        {
+          "paso_id": "S1",
+          "titulo": "Suspender el medicamento indicado",
+          "texto_simple": "Deja de tomar el medicamento anticoagulante de ejemplo que te indicó tu médico. Si tienes dudas, llama al centro.",
+          "desfase_horas": -120,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S2",
+          "titulo": "Preparar tus documentos",
+          "texto_simple": "Junta tu cédula, la orden médica y la lista de tus medicamentos.",
+          "desfase_horas": -72,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S3",
+          "titulo": "Ducha con jabón especial",
+          "texto_simple": "Dúchate la noche anterior con el jabón que te entregaron.",
+          "desfase_horas": -11.5,
+          "tipo": "hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S4",
+          "titulo": "Última comida",
+          "texto_simple": "Después de esta hora no comas ni tomes líquidos, salvo agua en poca cantidad.",
+          "desfase_horas": -8,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S5",
+          "titulo": "Llegar al centro",
+          "texto_simple": "Llega a la recepción del centro con tu acompañante.",
+          "desfase_horas": -2,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S6",
+          "titulo": "Venir con acompañante",
+          "texto_simple": "Ven con un adulto que te acompañe de vuelta a casa.",
+          "desfase_horas": -2,
+          "tipo": "llevar",
+          "critico": false
+        }
+      ]
+    },
+    {
+      "procedimiento_id": "PROC-03",
+      "nombre": "Colonoscopía con sedación",
+      "especialidad_codigo": 18,
+      "duracion_estimada_min": 60,
+      "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas.",
+      "pasos": [
+        {
+          "paso_id": "S1",
+          "titulo": "Suspender el medicamento indicado",
+          "texto_simple": "Deja de tomar el medicamento anticoagulante de ejemplo que te indicó tu médico. Si tienes dudas, llama al centro.",
+          "desfase_horas": -72,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S2",
+          "titulo": "Preparar tus documentos",
+          "texto_simple": "Junta tu cédula, la orden médica y la lista de tus medicamentos.",
+          "desfase_horas": -72,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S8",
+          "titulo": "Dieta líquida",
+          "texto_simple": "Solo líquidos claros durante este día.",
+          "desfase_horas": -36,
+          "tipo": "no hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S7",
+          "titulo": "Preparación de limpieza",
+          "texto_simple": "Toma la preparación de limpieza que te entregaron, en la hora indicada.",
+          "desfase_horas": -16,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S4",
+          "titulo": "Última comida",
+          "texto_simple": "Después de esta hora no comas ni tomes líquidos, salvo agua en poca cantidad.",
+          "desfase_horas": -12,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S3",
+          "titulo": "Ducha con jabón especial",
+          "texto_simple": "Dúchate la noche anterior con el jabón que te entregaron.",
+          "desfase_horas": -11.5,
+          "tipo": "hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S5",
+          "titulo": "Llegar al centro",
+          "texto_simple": "Llega a la recepción del centro con tu acompañante.",
+          "desfase_horas": -1.5,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S6",
+          "titulo": "Venir con acompañante",
+          "texto_simple": "Ven con un adulto que te acompañe de vuelta a casa.",
+          "desfase_horas": -1.5,
+          "tipo": "llevar",
+          "critico": false
+        }
+      ]
+    },
+    {
+      "procedimiento_id": "PROC-04",
+      "nombre": "Cirugía de cataratas",
+      "especialidad_codigo": 44,
+      "duracion_estimada_min": 60,
+      "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas.",
+      "pasos": [
+        {
+          "paso_id": "S1",
+          "titulo": "Suspender el medicamento indicado",
+          "texto_simple": "Deja de tomar el medicamento anticoagulante de ejemplo que te indicó tu médico. Si tienes dudas, llama al centro.",
+          "desfase_horas": -72,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S2",
+          "titulo": "Preparar tus documentos",
+          "texto_simple": "Junta tu cédula, la orden médica y la lista de tus medicamentos.",
+          "desfase_horas": -72,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S3",
+          "titulo": "Ducha con jabón especial",
+          "texto_simple": "Dúchate la noche anterior con el jabón que te entregaron.",
+          "desfase_horas": -11.5,
+          "tipo": "hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S4",
+          "titulo": "Última comida",
+          "texto_simple": "Después de esta hora no comas ni tomes líquidos, salvo agua en poca cantidad.",
+          "desfase_horas": -6,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S5",
+          "titulo": "Llegar al centro",
+          "texto_simple": "Llega a la recepción del centro con tu acompañante.",
+          "desfase_horas": -1.5,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S6",
+          "titulo": "Venir con acompañante",
+          "texto_simple": "Ven con un adulto que te acompañe de vuelta a casa.",
+          "desfase_horas": -1.5,
+          "tipo": "llevar",
+          "critico": false
+        }
+      ]
+    },
+    {
+      "procedimiento_id": "PROC-05",
+      "nombre": "Cirugía de rodilla ambulatoria",
+      "especialidad_codigo": 53,
+      "duracion_estimada_min": 60,
+      "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas.",
+      "pasos": [
+        {
+          "paso_id": "S1",
+          "titulo": "Suspender el medicamento indicado",
+          "texto_simple": "Deja de tomar el medicamento anticoagulante de ejemplo que te indicó tu médico. Si tienes dudas, llama al centro.",
+          "desfase_horas": -168,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S2",
+          "titulo": "Preparar tus documentos",
+          "texto_simple": "Junta tu cédula, la orden médica y la lista de tus medicamentos.",
+          "desfase_horas": -72,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S3",
+          "titulo": "Ducha con jabón especial",
+          "texto_simple": "Dúchate la noche anterior con el jabón que te entregaron.",
+          "desfase_horas": -11.5,
+          "tipo": "hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S4",
+          "titulo": "Última comida",
+          "texto_simple": "Después de esta hora no comas ni tomes líquidos, salvo agua en poca cantidad.",
+          "desfase_horas": -8,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S9",
+          "titulo": "Ropa cómoda",
+          "texto_simple": "Usa ropa suelta y cómoda. No uses joyas ni esmalte de uñas.",
+          "desfase_horas": -3,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S5",
+          "titulo": "Llegar al centro",
+          "texto_simple": "Llega a la recepción del centro con tu acompañante.",
+          "desfase_horas": -2,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S6",
+          "titulo": "Venir con acompañante",
+          "texto_simple": "Ven con un adulto que te acompañe de vuelta a casa.",
+          "desfase_horas": -2,
+          "tipo": "llevar",
+          "critico": false
+        }
+      ]
+    },
+    {
+      "procedimiento_id": "PROC-06",
+      "nombre": "Biopsia con sedación",
+      "especialidad_codigo": 4,
+      "duracion_estimada_min": 60,
+      "aviso": "Instrucciones de ejemplo del desafío, no son indicaciones médicas.",
+      "pasos": [
+        {
+          "paso_id": "S1",
+          "titulo": "Suspender el medicamento indicado",
+          "texto_simple": "Deja de tomar el medicamento anticoagulante de ejemplo que te indicó tu médico. Si tienes dudas, llama al centro.",
+          "desfase_horas": -120,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S2",
+          "titulo": "Preparar tus documentos",
+          "texto_simple": "Junta tu cédula, la orden médica y la lista de tus medicamentos.",
+          "desfase_horas": -72,
+          "tipo": "llevar",
+          "critico": false
+        },
+        {
+          "paso_id": "S3",
+          "titulo": "Ducha con jabón especial",
+          "texto_simple": "Dúchate la noche anterior con el jabón que te entregaron.",
+          "desfase_horas": -11.5,
+          "tipo": "hacer",
+          "critico": false
+        },
+        {
+          "paso_id": "S4",
+          "titulo": "Última comida",
+          "texto_simple": "Después de esta hora no comas ni tomes líquidos, salvo agua en poca cantidad.",
+          "desfase_horas": -8,
+          "tipo": "no hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S5",
+          "titulo": "Llegar al centro",
+          "texto_simple": "Llega a la recepción del centro con tu acompañante.",
+          "desfase_horas": -1.5,
+          "tipo": "hacer",
+          "critico": true
+        },
+        {
+          "paso_id": "S6",
+          "titulo": "Venir con acompañante",
+          "texto_simple": "Ven con un adulto que te acompañe de vuelta a casa.",
+          "desfase_horas": -1.5,
+          "tipo": "llevar",
+          "critico": false
+        }
+      ]
+    }
+  ]
+}

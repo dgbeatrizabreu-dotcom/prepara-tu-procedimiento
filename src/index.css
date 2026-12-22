@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  /* R5: el ajuste de tamaño de lectura agranda el texto, no los márgenes ni los íconos.
+     Por eso el espaciado se mide en px y la tipografía en rem. */
+  --spacing: 4px;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Soft Lavender-White Healthcare Palette (inspired by reference UI) */
+  --color-canvas: #f7f6fc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1effa;
+  --color-border-subtle: #e7e3f4;
+  --color-border-strong: #c8bfe8;
+
+  --color-ink: #171429;
+  --color-ink-secondary: #4e4a66;
+  --color-ink-muted: #6c6885;
+
+  /* Primary Iris Violet — WCAG AA >= 6.1:1 with white text */
+  --color-brand: #5b46d6;
+  --color-brand-hover: #4a37ba;
+  --color-brand-light: #7b6cf0;
+  --color-brand-soft: #efebfc;
+  --color-brand-border: #cfc6f5;
+
+  --color-done: #166534;
+  --color-done-soft: #ecfdf5;
+  --color-done-border: #a7f3d0;
+
+  --color-warn: #9a3412;
+  --color-warn-soft: #fff7ed;
+  --color-warn-border: #fdba74;
+
+  --color-danger: #991b1b;
+  --color-danger-soft: #fef2f2;
+  --color-danger-border: #fca5a5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: linear-gradient(180deg, #eae4fc 0%, #f5f3fc 260px, #f7f6fc 520px);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 3px solid #5b46d6;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.soft-card {
+  background-color: #ffffff;
+  border: 1px solid #ece9f7;
+  box-shadow: 0 8px 28px rgba(91, 70, 214, 0.05);
+}
+
+.soft-lavender-card {
+  background: linear-gradient(135deg, #f1edfd 0%, #e7e1fc 100%);
+  border: 1px solid #ddd4f7;
+}
+
+.soft-violet-hero {
+  background: linear-gradient(135deg, #634fe0 0%, #5b46d6 100%);
+  box-shadow: 0 12px 32px rgba(91, 70, 214, 0.24);
+}
+
+.soft-surgery-gradient {
+  background: radial-gradient(
+    125% 125% at 100% 100%,
+    #6148e0 0%,
+    #7848e0 28%,
+    #9448e1 58%,
+    #9b48e1 100%
+  );
+  box-shadow: 0 12px 30px rgba(97, 72, 224, 0.26);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  main {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* CA6 / WCAG AA: texto de ejemplo en campos con contraste suficiente (≈5:1) */
+input::placeholder,
+textarea::placeholder {
+  color: #6c6885;
+  opacity: 1;
+}
+
+/* R5 / CA4: con texto al 200 % en 360 px nada se corta ni se sale de la pantalla.
+   Las palabras largas (correos, teléfonos) pueden pasar a la línea siguiente
+   y los botones con forma de píldora nunca superan el ancho disponible. */
+body {
+  overflow-wrap: break-word;
+}
+a.inline-flex,
+button.inline-flex {
+  max-width: 100%;
+}
+a.inline-flex > span,
+button.inline-flex > span {
+  min-width: 0;
+}
+
+/* Títulos muy grandes en pantallas angostas: si una palabra no cabe, se corta con guion */
+h1,
+h2,
+h3 {
+  hyphens: auto;
+}
+
+/* CA5: al moverse con Tab, la barra inferior fija no tapa el elemento con foco */
+html {
+  scroll-padding-top: 76px;
+  scroll-padding-bottom: 8rem;
+}

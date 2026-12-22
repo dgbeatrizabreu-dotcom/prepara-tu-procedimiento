@@ -1,0 +1,41 @@
+{
+  "fecha_referencia": "2026-12-16",
+  "nota": "Casos de los criterios de aceptación y su resultado esperado. Úsalos como pruebas.",
+  "CA1": {
+    "paciente_id": "PAC-061",
+    "inicio": "2027-01-12T08:30",
+    "paso": "S4 Última comida (8 horas antes)",
+    "esperado": "2027-01-12T00:30"
+  },
+  "CA2": {
+    "paso": "S5 Llegar al centro (2 horas antes)",
+    "esperado": "2027-01-12T06:30"
+  },
+  "CA3": {
+    "paciente_id": "PAC-061",
+    "cambio": {
+      "nuevo_inicio": "2027-01-13T10:00"
+    },
+    "esperado": {
+      "S4 Última comida": {
+        "antes": "2027-01-12T00:30",
+        "despues": "2027-01-13T02:00"
+      },
+      "S5 Llegar al centro": {
+        "antes": "2027-01-12T06:30",
+        "despues": "2027-01-13T08:00"
+      }
+    }
+  },
+  "CA4_a_CA6": "Se comprueban en tu interfaz: 360 px con texto al 200 %, navegación con teclado y revisión automática de accesibilidad.",
+  "CA7": {
+    "ahora": "2027-01-11T09:00",
+    "pacientes": "lista_enfermera en pacientes_demo.json",
+    "esperado_necesita_ayuda": [
+      "PAC-063",
+      "PAC-067",
+      "PAC-070"
+    ],
+    "nota": "PAC-063 tiene cirugía el 12-01 a las 08:30 (faltan 23,5 horas) y no marcó el paso crítico S1. PAC-066 no aparece: su cirugía es en 25 horas."
+  }
+}

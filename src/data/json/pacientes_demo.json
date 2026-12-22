@@ -1,0 +1,115 @@
+{
+  "aviso": "DATOS 100 % FICTICIOS. No corresponden a personas, pacientes, notas ni registros reales.",
+  "pacientes": [
+    {
+      "paciente_id": "PAC-061",
+      "tipo_identificador": 7,
+      "codigo_cirugia": "CIR-4821",
+      "procedimiento_id": "PROC-01",
+      "inicio": "2027-01-12T08:30",
+      "acompanante": {
+        "nombre": "Rosa (acompañante ficticia)",
+        "parentesco": "hija"
+      },
+      "pasos_marcados": []
+    },
+    {
+      "paciente_id": "PAC-062",
+      "tipo_identificador": 7,
+      "codigo_cirugia": "CIR-5530",
+      "procedimiento_id": "PROC-03",
+      "inicio": "2027-01-14T07:00",
+      "acompanante": {
+        "nombre": "Luis (acompañante ficticio)",
+        "parentesco": "esposo"
+      },
+      "pasos_marcados": [
+        "S2"
+      ]
+    },
+    {
+      "paciente_id": "PAC-064",
+      "tipo_identificador": 7,
+      "codigo_cirugia": "CIR-6107",
+      "procedimiento_id": "PROC-04",
+      "inicio": "2027-01-13T09:30",
+      "acompanante": {
+        "nombre": "Marta (acompañante ficticia)",
+        "parentesco": "hermana"
+      },
+      "pasos_marcados": []
+    }
+  ],
+  "lista_enfermera": {
+    "ahora": "2027-01-11T09:00",
+    "pacientes": [
+      {
+        "paciente_id": "PAC-063",
+        "procedimiento_id": "PROC-01",
+        "inicio": "2027-01-12T08:30",
+        "pasos_marcados": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "paciente_id": "PAC-065",
+        "procedimiento_id": "PROC-01",
+        "inicio": "2027-01-12T08:30",
+        "pasos_marcados": [
+          "S1",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "paciente_id": "PAC-066",
+        "procedimiento_id": "PROC-02",
+        "inicio": "2027-01-12T10:00",
+        "pasos_marcados": []
+      },
+      {
+        "paciente_id": "PAC-067",
+        "procedimiento_id": "PROC-04",
+        "inicio": "2027-01-11T14:00",
+        "pasos_marcados": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "paciente_id": "PAC-068",
+        "procedimiento_id": "PROC-05",
+        "inicio": "2027-01-13T08:00",
+        "pasos_marcados": []
+      },
+      {
+        "paciente_id": "PAC-069",
+        "procedimiento_id": "PROC-06",
+        "inicio": "2027-01-11T11:00",
+        "pasos_marcados": [
+          "S1",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "paciente_id": "PAC-070",
+        "procedimiento_id": "PROC-03",
+        "inicio": "2027-01-12T07:30",
+        "pasos_marcados": [
+          "S2",
+          "S7"
+        ]
+      },
+      {
+        "paciente_id": "PAC-071",
+        "procedimiento_id": "PROC-01",
+        "inicio": "2027-01-15T08:30",
+        "pasos_marcados": []
+      }
+    ]
+  }
+}

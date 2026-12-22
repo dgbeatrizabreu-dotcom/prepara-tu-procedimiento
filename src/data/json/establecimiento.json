@@ -1,0 +1,15 @@
+{
+  "aviso": "DATOS 100 % FICTICIOS. No corresponden a personas, pacientes, notas ni registros reales.",
+  "codigo_deis": 999001,
+  "nombre": "Centro Médico Aurora Providencia (ficticio)",
+  "region_codigo": 13,
+  "comuna_codigo": 13123,
+  "direccion": {
+    "tipo_via_codigo": 2,
+    "nombre_via": "Avenida Ficticia",
+    "numero": "1234",
+    "comuna_codigo": 13123,
+    "region_codigo": 13
+  },
+  "recepcion": "Piso 1, mesón de admisión"
+}
